@@ -2,8 +2,7 @@
 
 **Harvesting the yield premium of Danish mortgage bonds over government bonds: a rate-neutral relative-value strategy, 1987–2026**
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gabsmm18/danish-mortgage-spread/blob/main/notebooks/danish_mortgage_spread.ipynb)
-
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gabsmm18/Danish-mbs-rate-neutral-carry/blob/main/notebooks/danish_mortgage_spread.ipynb)
 ## Abstract
 
 Danish mortgage bonds yield more than Danish government bonds. This project studies that premium as a trade: long mortgage bonds, short government bonds, financed in repo. Using monthly Statistics Denmark data from January 1987 to October 2026, it shows that the simple yield spread is not neutral to interest rates: mortgage yields move only 0.59 for every 1.0 move in 10-year government yields (t = 18), so the simple spread trade carries a large hidden rate exposure (correlation of 0.66 with changes in the 10-year yield). Sizing the government leg with a rolling 60-month beta removes this exposure (correlation −0.01) and raises the Sharpe ratio from 0.34 to 0.86. Once rates are hedged, the negative convexity of callable mortgage bonds becomes visible: large rate moves in either direction widen the hedged spread (t = 2.0). The hedged carry mean-reverts with a half-life of about seven months, and scaling the position by its z-score lifts the Sharpe ratio to 1.21. The main risk is a fast rise in rates: in 2022 the hedged strategy lost 6.4% as mortgage bonds extended in duration faster than the backward-looking hedge ratio adjusted.
