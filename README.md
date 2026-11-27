@@ -141,32 +141,11 @@ Mortgage bonds are expensive relative to their history, and the timed strategy h
 - **Funding.** Repo rates are proxied by money-market rates spliced from several Statbank series. Before 1992 the splice relies on series with sparse or placeholder values; these years only enter the beta and z-score estimation windows, not the backtest. Mortgage bonds also carry a haircut and a small funding premium that is not modelled.
 - **No leverage or capacity constraints.** Returns are per unit of notional.
 
-## 5. Repository structure
-
-```
-danish-mortgage-spread/
-├── README.md
-├── requirements.txt
-├── src/
-│   └── mortgage_spread.py          # data download, strategies and statistics
-├── notebooks/
-│   └── danish_mortgage_spread.ipynb # full analysis with outputs
-└── figures/
-    ├── cumulative_drawdown.png
-    └── spread_overview.png
-```
-
-## 6. How to run
-
-Open the notebook in Google Colab with the badge above and select **Runtime → Run all**. No API key is required. Locally:
-
-```bash
-pip install -r requirements.txt
-jupyter notebook notebooks/danish_mortgage_spread.ipynb
-```
 
 ## References
 
 - Duarte, J., Longstaff, F. A. and Yu, F. (2007). Risk and return in fixed-income arbitrage: Nickels in front of a steamroller? *Review of Financial Studies*, 20(3), 769–811.
 - Gabaix, X., Krishnamurthy, A. and Vigneron, O. (2007). Limits of arbitrage: Theory and evidence from the mortgage-backed securities market. *Journal of Finance*, 62(2), 557–595.
 - Boudoukh, J., Whitelaw, R. F., Richardson, M. and Stanton, R. (1997). Pricing mortgage-backed securities in a multifactor interest rate environment: A multivariate density estimation approach. *Review of Financial Studies*, 10(2), 405–446.
+
+Mattia Mariani
